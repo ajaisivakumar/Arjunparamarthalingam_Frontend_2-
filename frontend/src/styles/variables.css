@@ -1,0 +1,34 @@
+:root {
+  --primary: #FF0000;
+  --primary-dark: #FF0000;
+  --primary-hover: #FFE100;
+  --primary-hover-surface: rgba(255, 0, 0, 0.14);
+  --background: #000000;
+  --accent: #FFE100;
+  --text: #FFFFFF;
+  --light-blue: rgba(255, 0, 0, 0.14);
+  --border: rgba(255, 0, 0, 0.3);
+
+  --surface-primary: var(--background);
+  --surface-tinted: var(--light-blue);
+  --surface-highlight: rgba(255, 225, 0, 0.16);
+  --surface-accent: var(--primary-dark);
+
+  --ink-primary: var(--text);
+  --ink-body: rgba(255, 255, 255, 0.92);
+  --ink-secondary: rgba(255, 255, 255, 0.72);
+  --ink-on-primary: var(--text);
+  --ink-on-accent: var(--background);
+
+  --border-subtle: var(--border);
+  --border-strong: rgba(255, 0, 0, 0.7);
+
+  --font-display: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Inter', Arial, sans-serif;
+  --font-serif: var(--font-display);
+  --font-sans: 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Inter', Arial, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
