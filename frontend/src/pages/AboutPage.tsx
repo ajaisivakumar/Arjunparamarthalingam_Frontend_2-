@@ -25,7 +25,7 @@ export function AboutPage() {
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-8 lg:grid-cols-[48%_52%] lg:gap-0">
             {/* Left Studio Portrait + Bottom-Right White Quote Overlay */}
-            <div className="relative overflow-hidden bg-white">
+            <div className="relative overflow-hidden bg-[#fff]">
               <div className="aspect-[4/4.5] w-full sm:aspect-[4/3.9] lg:h-[calc(100dvh-9rem)] lg:max-h-[560px] lg:aspect-auto">
                 <img
                   src="/images/about/faculty-profile-portrait.webp"
@@ -34,7 +34,7 @@ export function AboutPage() {
                   height={709}
                   onError={(event) => hideFailedImage(event.currentTarget)}
                   onLoad={(event) => showLoadedImage(event.currentTarget)}
-                  className="h-full w-full object-contain object-bottom pt-3 mix-blend-multiply lg:pt-4 lg:pl-6 lg:object-[25%_top]"
+                  className="h-full w-full object-contain object-bottom pt-3 mix-blend-normal lg:pt-4 lg:pl-6 lg:object-[25%_top]"
                 />
               </div>
 
